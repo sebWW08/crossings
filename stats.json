@@ -1,4 +1,23 @@
 {
+ "2026-12-02": {
+  "visitors": 4,
+  "newDevices": 3,
+  "polls": 11,
+  "landings": {
+   "crossing": 2,
+   "home": 3
+  },
+  "referrers": {
+   "google.com": 1
+  },
+  "crossings": {
+   "bedhampton": 3,
+   "havant": 1,
+   "cosham": 1,
+   "cross-lane": 1
+  },
+  "feedback": {}
+ },
  "2026-12-01": {
   "visitors": 0,
   "newDevices": 0,
