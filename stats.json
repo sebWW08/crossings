@@ -1,4 +1,17 @@
 {
+ "2026-12-04": {
+  "visitors": 2,
+  "newDevices": 1,
+  "polls": 4,
+  "landings": {
+   "crossing": 2
+  },
+  "referrers": {},
+  "crossings": {
+   "warblington": 2
+  },
+  "feedback": {}
+ },
  "2026-12-03": {
   "visitors": 1,
   "newDevices": 1,
