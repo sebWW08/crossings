@@ -10625,5 +10625,30 @@
   ],
   "dataAge": 9010,
   "live": true
+ },
+ {
+  "at": "2026-12-05T12:06:01.986Z",
+  "crossing": "warblington",
+  "observed": "down",
+  "predicted": "soon",
+  "lead": 150,
+  "openAfter": 30,
+  "prevOpenAt": 1796472289698,
+  "predictedAt": 1796472472609,
+  "closeAt": 1796472472609,
+  "openAt": 1796472652609,
+  "trains": [
+   {
+    "id": "PMS@11:57>BTN",
+    "basis": "HAV→CCH",
+    "coaches": null,
+    "assumed": false,
+    "held": false,
+    "closeAt": 1796472472609,
+    "openAt": 1796472652609
+   }
+  ],
+  "dataAge": 2674,
+  "live": true
  }
 ]
