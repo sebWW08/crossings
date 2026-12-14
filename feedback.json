@@ -10650,5 +10650,30 @@
   ],
   "dataAge": 2674,
   "live": true
+ },
+ {
+  "at": "2026-12-14T17:08:25.128Z",
+  "crossing": "bedhampton",
+  "observed": "down",
+  "predicted": "open",
+  "lead": 150,
+  "openAfter": 30,
+  "prevOpenAt": 1797268062166,
+  "predictedAt": 1797268246711,
+  "closeAt": 1797268246711,
+  "openAt": 1797268426711,
+  "trains": [
+   {
+    "id": "PMS@16:57>BTN",
+    "basis": "FTN→HAV",
+    "coaches": null,
+    "assumed": false,
+    "held": false,
+    "closeAt": 1797268246711,
+    "openAt": 1797268426711
+   }
+  ],
+  "dataAge": 1171,
+  "live": true
  }
 ]
