@@ -10675,5 +10675,107 @@
   ],
   "dataAge": 1171,
   "live": true
+ },
+ {
+  "at": "2026-12-18T15:47:44.417Z",
+  "crossing": "bedhampton",
+  "observed": "down",
+  "predicted": "closed",
+  "lead": 150,
+  "openAfter": 30,
+  "prevOpenAt": null,
+  "predictedAt": 1797609065888,
+  "closeAt": 1797608526990,
+  "openAt": 1797609065888,
+  "trains": [
+   {
+    "id": "PMH@15:29>VIC",
+    "basis": "HLS→HAV",
+    "coaches": null,
+    "assumed": false,
+    "held": false,
+    "closeAt": 1797608526990,
+    "openAt": 1797608706990
+   },
+   {
+    "id": "WAT@14:30>PMH",
+    "basis": "HAV→FTN",
+    "coaches": null,
+    "assumed": false,
+    "held": false,
+    "closeAt": 1797608653289,
+    "openAt": 1797608833289
+   },
+   {
+    "id": "PMH@15:33>WAT",
+    "basis": "BDH departure",
+    "coaches": 10,
+    "assumed": false,
+    "held": true,
+    "closeAt": 1797608810000,
+    "openAt": 1797609060133
+   },
+   {
+    "id": "BTN@14:43>SOU",
+    "basis": "HAV→CSA",
+    "coaches": null,
+    "assumed": false,
+    "held": false,
+    "closeAt": 1797608885888,
+    "openAt": 1797609065888
+   }
+  ],
+  "dataAge": 20523,
+  "live": true
+ },
+ {
+  "at": "2026-12-18T15:51:09.529Z",
+  "crossing": "bedhampton",
+  "observed": "down",
+  "predicted": "open",
+  "lead": 150,
+  "openAfter": 30,
+  "prevOpenAt": 1797608433624,
+  "predictedAt": 1797609354112,
+  "closeAt": 1797609354112,
+  "openAt": 1797609534112,
+  "trains": [
+   {
+    "id": "SOU@15:20>BTN",
+    "basis": "CSA→HAV",
+    "coaches": null,
+    "assumed": false,
+    "held": false,
+    "closeAt": 1797609354112,
+    "openAt": 1797609534112
+   }
+  ],
+  "dataAge": 3699,
+  "live": true
+ },
+ {
+  "at": "2026-12-18T15:51:40.239Z",
+  "crossing": "bedhampton",
+  "observed": "down",
+  "predicted": "open",
+  "lead": 150,
+  "openAfter": 30,
+  "prevOpenAt": 1797609065888,
+  "predictedAt": 1797609354112,
+  "closeAt": 1797609354112,
+  "openAt": 1797609534112,
+  "trains": [
+   {
+    "id": "SOU@15:20>BTN",
+    "basis": "CSA→HAV",
+    "coaches": null,
+    "assumed": false,
+    "held": false,
+    "closeAt": 1797609354112,
+    "openAt": 1797609534112
+   }
+  ],
+  "dataAge": 3305,
+  "live": true
  }
 ]

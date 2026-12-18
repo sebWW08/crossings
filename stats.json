@@ -1,4 +1,21 @@
 {
+ "2026-12-18": {
+  "visitors": 1,
+  "newDevices": 0,
+  "polls": 10,
+  "landings": {
+   "crossing": 1
+  },
+  "referrers": {
+   "facebook.com": 1
+  },
+  "crossings": {
+   "bedhampton": 1
+  },
+  "feedback": {
+   "bedhampton": 3
+  }
+ },
  "2026-12-17": {
   "visitors": 1,
   "newDevices": 0,
